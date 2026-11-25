@@ -12,7 +12,7 @@ Glosario: una tabla con al menos 8 términos de la Parte 1 explicados por ti.
 6. pull descargarte el estado de un repo
 7. origin  El nombre que Git da a la copia que está en GitHub
 8. stage Elegir qué cambios entran en el próximo commit
-![mi_primo_el_gallo]([https://es.pinterest.com/pin/1008243435364123701/](https://i.pinimg.com/736x/82/c0/e7/82c0e79a238a246b883ea186eac3f5b4.jpg))
+![mi_primo_el_gallo]([img/https://es.pinterest.com/pin/1008243435364123701/](https://i.pinimg.com/736x/82/c0/e7/82c0e79a238a246b883ea186eac3f5b4.jpg))
 5. ## Comandos que he usado: un bloque de código bash con los comandos de la Parte 2, y
 debajo una lista con puntos explicando qué hace cada uno. Dentro del texto, los comandos en
 formato código.
