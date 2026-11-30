@@ -37,7 +37,10 @@ gh auth login
 
 9. ## Lista de comprobación: una lista de tareas con casillas, marcando lo que ya has hecho de esta guía.
 
-- ¿Que he hecho?
-[X] Todo [] Nada
+# ¿Que he hecho?
+
+[x] Todo [ ] Nada
 11. ## Enlaces: al menos dos enlaces: tu perfil de GitHub y la documentación oficial de Git
-(https://git-scm.com/doc).
+
+https://github.com/gonzalojt2007
+https://git-scm.com/doc
