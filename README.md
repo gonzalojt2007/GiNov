@@ -1,4 +1,3 @@
-<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/80d4902f-930b-4bab-afbf-4b24b5140046" /># GitNov Gonzalo Jiménez
 ## Qué es Git y qué es GitHub
  Git Es la parte del *CMD*
 GitHub es la parte *WEB*
@@ -14,7 +13,7 @@ Glosario: una tabla con al menos 8 términos de la Parte 1 explicados por ti.
 8. stage Elegir qué cambios entran en el próximo commit
 
 ![Descripción de la imagen]
-((https://i.pinimg.com/736x/ad/65/ef/ad65ef834c6e53f354d64a8b3502179c.jpg)
+(https://i.pinimg.com/736x/ad/65/ef/ad65ef834c6e53f354d64a8b3502179c.jpg)
 
 5. ## Comandos que he usado: un bloque de código bash con los comandos de la Parte 2, y
 debajo una lista con puntos explicando qué hace cada uno. Dentro del texto, los comandos en
