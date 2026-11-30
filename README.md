@@ -1,4 +1,4 @@
-# GitNov Gonzalo Jiménez
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/80d4902f-930b-4bab-afbf-4b24b5140046" /># GitNov Gonzalo Jiménez
 ## Qué es Git y qué es GitHub
  Git Es la parte del *CMD*
 GitHub es la parte *WEB*
