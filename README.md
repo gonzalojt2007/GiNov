@@ -15,8 +15,12 @@ Glosario: una tabla con al menos 8 términos de la Parte 1 explicados por ti.
 5. ## Comandos que he usado: un bloque de código bash con los comandos de la Parte 2, y debajo una lista con puntos explicando qué hace cada uno. Dentro del texto, los comandos en formato código.
  ```bash
 git pull
-``` 
-
+sudo apt install gh
+gh repo create GiNov --private --source=. --remote=origin --push
+gh auth login
+```
+---
+git pull:
 6. ## Mi repositorio: la imagen img/captura-repo.png.
 
 <img width="470" height="474" alt="image" src="https://github.com/user-attachments/assets/42c2cd71-1b89-4386-89b2-8e6efffe13c0" />
