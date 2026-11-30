@@ -33,7 +33,11 @@ gh auth login
 
 8. ## Qué me ha costado más: un párrafo sincero.
 
+> Lo que más me ha costado ha sido crear el repositorio desde GIT y poner la imagen.
+
 9. ## Lista de comprobación: una lista de tareas con casillas, marcando lo que ya has hecho de esta guía.
 
-10. ## Enlaces: al menos dos enlaces: tu perfil de GitHub y la documentación oficial de Git
+- ¿Que he hecho?
+[X] Todo [] Nada
+11. ## Enlaces: al menos dos enlaces: tu perfil de GitHub y la documentación oficial de Git
 (https://git-scm.com/doc).
