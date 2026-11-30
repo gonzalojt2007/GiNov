@@ -12,16 +12,18 @@ Glosario: una tabla con al menos 8 términos de la Parte 1 explicados por ti.
 7. origin  El nombre que Git da a la copia que está en GitHub
 8. stage Elegir qué cambios entran en el próximo commit
 
-<img width="470" height="474" alt="image" src="https://github.com/user-attachments/assets/42c2cd71-1b89-4386-89b2-8e6efffe13c0" />
-
-
 5. ## Comandos que he usado: un bloque de código bash con los comandos de la Parte 2, y debajo una lista con puntos explicando qué hace cada uno. Dentro del texto, los comandos en formato código.
+ ```bash
+git pull
+``` 
 
 6. ## Mi repositorio: la imagen img/captura-repo.png.
 
-7. ## Qué me ha costado más: un párrafo sincero.
+<img width="470" height="474" alt="image" src="https://github.com/user-attachments/assets/42c2cd71-1b89-4386-89b2-8e6efffe13c0" />
 
-8. ## Lista de comprobación: una lista de tareas con casillas, marcando lo que ya has hecho de esta guía.
+8. ## Qué me ha costado más: un párrafo sincero.
 
-9. ## Enlaces: al menos dos enlaces: tu perfil de GitHub y la documentación oficial de Git
+9. ## Lista de comprobación: una lista de tareas con casillas, marcando lo que ya has hecho de esta guía.
+
+10. ## Enlaces: al menos dos enlaces: tu perfil de GitHub y la documentación oficial de Git
 (https://git-scm.com/doc).
