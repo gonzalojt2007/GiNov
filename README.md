@@ -19,8 +19,14 @@ sudo apt install gh
 gh repo create GiNov --private --source=. --remote=origin --push
 gh auth login
 ```
+
 ---
-git pull:
+
+- git pull: Para descargar código
+- sudo apt install gh: Instalación de la herramienta GH
+- gh repo create GiNov --private --source=. --remote=origin --push: crear repositorio
+- gh auth login: Iniciar sesión en github
+
 6. ## Mi repositorio: la imagen img/captura-repo.png.
 
 <img width="470" height="474" alt="image" src="https://github.com/user-attachments/assets/42c2cd71-1b89-4386-89b2-8e6efffe13c0" />
