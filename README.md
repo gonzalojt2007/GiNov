@@ -13,7 +13,8 @@ Glosario: una tabla con al menos 8 términos de la Parte 1 explicados por ti.
 8. stage Elegir qué cambios entran en el próximo commit
 
 ![Descripción de la imagen]
-(https://i.pinimg.com/736x/ad/65/ef/ad65ef834c6e53f354d64a8b3502179c.jpg)
+(<img width="470" height="474" alt="image" src="https://github.com/user-attachments/assets/42c2cd71-1b89-4386-89b2-8e6efffe13c0" />
+)
 
 5. ## Comandos que he usado: un bloque de código bash con los comandos de la Parte 2, y
 debajo una lista con puntos explicando qué hace cada uno. Dentro del texto, los comandos en
